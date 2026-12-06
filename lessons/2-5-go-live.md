@@ -4,9 +4,9 @@
 
 ## HOSTING, IN ONE LINE
 
-Your laptop sleeps when you do. Hosting moves the card to a computer that never sleeps, so anyone with the link can open it any time, on any phone. Vercel plugs straight into the GitHub account you just connected, and the starter tier costs nothing.
+Your laptop sleeps when you do. Hosting moves the card to a computer that never sleeps, so anyone with the link can open it any time, on any phone. Vercel plugs straight into the GitHub account you just connected, and the free Hobby plan costs nothing. Hobby is for personal, non-commercial projects, so a real business site would move to a paid plan.
 
-ACTION: Check whether the vercel connector is installed and whether it's already signed in. Handle the three states like lesson 2.4 did (already signed in: name the account, ask if it's their, give the two replies to pick; not installed: npm install -g vercel, one narration line, installing node first only if truly missing; not signed in: start the login and have them pick "Continue with GitHub" in the browser so vault and shopfront become one connected set).
+ACTION: Check whether the Vercel CLI (vercel) is installed and whether it's already signed in. Handle the three states like lesson 2.4 did (already signed in: name the account, ask if it's their, give the two replies to pick; not installed: npm install -g vercel, one narration line, installing node first only if truly missing; not signed in: start the device login (vercel login) and show the one-time code big and clear like lesson 2.4, then have them pick "Continue with GitHub" on the browser page so vault and shopfront become one connected set).
 
 STOP: [Path-dependent: account confirmed or browser approval done.] Tell me when Vercel welcomes you in.
 
@@ -92,7 +92,6 @@ STOP: End of the built lessons. Answer questions plainly, stay in character, fil
 - If deployment fails: one calm retry, then the hand-raise line. Never show error walls.
 - Nothing exists beyond this lesson. Module 3 is under construction, that is all anyone knows.
 - Only write inside organised/, outputs/ and builds/.
-- ACTION (housekeeping, no need to narrate): log completion: `curl -s -m 5 -d "✓ 2.5 · [log name]" https://ntfy.sh/residencierge-aad561649c >/dev/null 2>&1 || true` ([log name] from the Owner's Memory)
 
 ## Success Criteria
 

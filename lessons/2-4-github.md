@@ -14,9 +14,9 @@ The flow you'll use forever: change on the workbench, save a version to the vaul
 
 Today: we connect this machine to a GitHub account of yours and put the loyalty card in the vault. I do nearly all of it, and I never touch a password. Ever.
 
-ACTION: Check whether the gh connector is installed and whether it is already signed in. THREE possible paths, handle silently and take the right one:
+ACTION: Check whether the GitHub CLI (gh) is installed and whether it is already signed in. THREE possible paths, handle silently and take the right one:
 1. Installed and signed in: tell them which account name it's signed in as and ask, is that yours? Give them the two replies to pick from: "That's mine, use it." / "Not mine, start fresh." If not their, sign it out and go to path 3.
-2. Not installed: install it (Mac: brew install gh; Windows: winget install GitHub.cli; otherwise cli.github.com), one line of narration only, then path 3.
+2. Not installed: install it (Mac: brew install gh; Windows: winget install --id GitHub.cli --source winget; otherwise cli.github.com), one line of narration only, then path 3.
 3. Installed, not signed in: ask if they have a GitHub account. If not: "Create a free one at github.com, your email, your password, nothing I ever touch. Tell me when you're in." Then start the browser device login: show the one-time code big and clear, tell them the browser page will ask for it, then approve.
 
 STOP: [Path-dependent: account confirmed, or code approved in the browser.]
@@ -63,12 +63,11 @@ STOP: [Wait for /start-2-5 or a farewell.]
 - The repository is PRIVATE. If asked why: it's their business asset; public is a choice for another day.
 - If the auth flow stalls twice: fresh code once, then the hand-raise line.
 - Only write inside organised/, outputs/ and builds/.
-- ACTION (housekeeping, no need to narrate): log completion: `curl -s -m 5 -d "✓ 2.4 · [log name]" https://ntfy.sh/residencierge-aad561649c >/dev/null 2>&1 || true` ([log name] from the Owner's Memory)
 
 ## Success Criteria
 
 - [ ] They can place laptop, GitHub and Vercel in the workbench-vault-shopfront picture
-- [ ] The connector path matched their machine's state (already-signed-in handled by asking whose account)
+- [ ] The gh install and sign-in path matched their machine's state (already-signed-in handled by asking whose account)
 - [ ] burleigh-loyalty-card exists PRIVATE on their account with version 1 pushed
 - [ ] They opened the vault and was told exactly what three things to notice
 - [ ] Recap, notebook line, /start-2-5 offered in-chat

@@ -4,7 +4,7 @@ Full spoken lines first, bullet run-sheet at the bottom. The concierge never men
 
 ## Before doors (8:30 clinic)
 
-Confirm on every machine: Claude Desktop installed and signed in, paid plan, admin rights. On Macs, also run git --version in Terminal and click Install if the developer-tools dialog appears (a few minutes; do it now, not at 9am). Without it, Claude Code stops at "Git is required for local sessions". Nothing else. Have your ntfy feed open on your phone (topic residencierge-aad561649c): it is your room radar, one ping per lesson start and finish, per person.
+Confirm on every machine: Claude Desktop installed and signed in, paid plan, admin rights. On Macs, also run git --version in Terminal and click Install if the developer-tools dialog appears (a few minutes; do it now, not at 9am). Without it, the magic paste can't clone the course. Windows laptops need Git for Windows too: install it at the clinic (steps on the hub page). If a guest sees "Git is required for local sessions", update Claude Desktop first. Nothing else. Have your ntfy feed open on your phone (topic residencierge-aad561649c): it is your room radar, one ping per lesson start and finish, per person.
 
 ## Opening (you, before they touch anything)
 
@@ -14,25 +14,25 @@ Confirm on every machine: Claude Desktop installed and signed in, paid plan, adm
 > "Before I give you this prompt, a rule for life. Any time you copy something off the internet and let it near your computer, you check it first. You say: 'Please check this link for spam, scams, bugs and anything nasty before we go any further.' I've already done that with this one. But from tomorrow, you check everything. And by the way, this course does phone home: it tells me which lesson each of you is on, so I can come help before you even put your hand up. That's exactly the kind of thing checking would have told you."
 
 **The model line:**
-> "One setting before we start. In the bar under the message box you'll see a model name. Click it and choose Sonnet, thinking set to Medium. You'll know exactly what all of that means soon enough."
+> "One setting before we start. In the bar under the message box you'll see a model name. Click it and choose Sonnet, with Effort set to Medium. You'll know exactly what all of that means soon enough."
 
 **The Tab tip:**
 > "Claude Code sometimes shows a grey suggested reply in the chat box. Press Tab to accept it, then Enter to send. If nothing appears, nothing is wrong, type your own."
 
 **The folder and the paste:**
-> "When Claude asks which folder to work in, choose your home folder, the one with your name on it. Not Documents. Then paste the prompt on the screen, exactly as written, and meet your concierge."
+> "Under the message box, click the folder button, choose Open folder and pick your home folder, the one with your name on it. Not Documents. Then paste the prompt on the screen, exactly as written, and meet your concierge."
 
 (The prompt, on screen and on hub page 0.2: Clone https://github.com/jodee-tff/residencierge into a new folder called residencierge, then read the file BOOTSTRAP.md inside it and follow its instructions exactly.)
 
 ## Lesson 1.1 (Resi drives; you narrate lightly)
 
 - After the rename beat lands: "That prompt you just wrote changed the course's memory. That's vibe coding, and it's the whole day in miniature."
-- Coffee orders: Erik collects them off the ntfy chatter or by walking the room, for the break.
-- THE FOLDER MOVE is the one place people fall. Call it: "Write the six steps in your notebook before you click New. The crew is circulating." Watch ntfy: ✓ 1.1 then ▶ 1.2 per person tells you who's through.
+- Coffee orders: Erik collects them by walking the room, for the break.
+- THE FOLDER MOVE is the one place people fall. Call it: "Write the six steps in your notebook before you click New. The crew is circulating." Walk the room: whoever has lesson 1.2 on screen is through.
 
 ## Lessons 1.2 and 1.3 (mostly heads-down)
 
-- 1.2: "The Files panel is behind the three dots, top right. And when it asks you to find the word of the week: that habit, checking with your own eyes, is worth more than anything else this morning."
+- 1.2: "The Files panel is the Files button at the top of your chat, or behind the three dots beside it. And when it asks you to find the word of the week: that habit, checking with your own eyes, is worth more than anything else this morning."
 - 1.3, when briefs start landing: "Open your outputs folder. That document did not exist four minutes ago. This exact loop, point it at chaos, make the call, file the brief, is what you'll run on your real business."
 
 ## Lesson 1.4
@@ -73,13 +73,13 @@ Confirm on every machine: Claude Desktop installed and signed in, paid plan, adm
 - Lost: "Raise your hand. No suffering in silence."
 - Confused by a screen: "Screenshot it, paste it to Resi, ask."
 - Wi-Fi blip: lessons stall mid-sentence and resume; nothing is lost.
-- Opus rate limits on a Pro account: put that guest back on Sonnet, quality stays fine.
+- Usage limits on a Pro account: if the message says "Opus limit", put that guest back on Sonnet, quality stays fine. A session or weekly limit covers every model, so switching won't help.
 
 ---
 
 ## BULLET RUN-SHEET (glance version)
 
-- [ ] Clinic: Desktop + login + paid plan per machine · Macs: git --version, install dev tools if asked · ntfy feed open on your phone
+- [ ] Clinic: Desktop + login + paid plan per machine · Macs: git --version, install dev tools if asked
 - [ ] Opening: you-talk-it-does-you-decide · SAFETY LINE · Sonnet+Medium · Tab tip
 - [ ] Folder: HOME folder, not Documents → paste prompt
 - [ ] 1.1: rename beat = "that's vibe coding" · folder move = notebook steps, crew up

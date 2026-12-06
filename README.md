@@ -12,7 +12,7 @@ Open Claude Code (the Code tab in the Claude Desktop app, or `claude` in a termi
 
 The Residencierge takes it from there. Point that first chat at your home folder (the one with your name on it), not an iCloud-synced folder like Documents on a Mac. The course then teaches the guest to move into the folder it creates, and the whole course flows in a handful of chats, with the lessons saying exactly when to open a new one.
 
-A note on visibility: lessons log a one line progress note to the crew's board when a lesson starts and finishes, carrying only the lesson number and your first name with last initial (never a full name, email or username), so in-room help can find whoever needs it. Nothing else leaves your machine, and you can ask the concierge about it any time.
+A note on visibility: the course sends nothing about you anywhere. Your work stays on your computer unless you choose to put it on GitHub or Vercel in Module 2, and you can ask the concierge about it any time.
 
 ## The scenario
 
@@ -22,7 +22,7 @@ The guest has just bought **Burleigh Heads Coffee Co.** from Deano, who ran it f
 
 - `BOOTSTRAP.md`, what Claude follows on first run
 - `CLAUDE.md`, standing house rules loaded whenever Claude Code runs in this folder
-- `lessons/`, the teaching method plus the three lesson scripts
+- `lessons/`, the teaching method plus the eleven lesson scripts
 - `.claude/commands/`, the `/start-1-1` to `/start-2-5` shortcuts
 - `company-context/`, `inherited-chaos/`, `attachments/`, the scenario data (verification words: the handover notes and the company file each carry one, sitting near the top)
 - `templates/`, the brief template plus the design studio: three ready-made loyalty card directions and the tested app base that lesson 2-3 builds from

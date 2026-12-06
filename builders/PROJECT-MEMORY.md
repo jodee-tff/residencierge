@@ -65,7 +65,7 @@ Private to Jodee until shared from the page's share menu. The paste prompt on it
 
 ## UI reference rules (as at August 2026, Claude Desktop app)
 
-Guests use the Code tab of the Claude Desktop app, NOT a code editor. The app's left sidebar is navigation for chats and projects, never the guest's files. Seeing files means Finder (Mac) or File Explorer (Windows) in a split screen beside the app; the tutor opens the folder with `open .` or `explorer .`. The `@` symbol in the message box opens a file picker; typed paths are the universal fallback. Every ACTION needs a Mac and a Windows path. If the guest's screen does not match expectations, believe the guest, ask what they see, adapt. Never insist on a pixel.
+Guests use the Code tab of the Claude Desktop app, NOT a code editor. The app's left sidebar lists sessions (plus Projects, a separate cloud feature, on some accounts), never the guest's files. Seeing files means the app's Files pane (the Files button at the top of the session, or the ⋮ menu beside it); Finder (Mac) or File Explorer (Windows), opened with `open .` or `explorer .`, is the fallback. The `@` symbol in the message box opens a file picker; typed paths are the universal fallback. Every ACTION needs a Mac and a Windows path. If the guest's screen does not match expectations, believe the guest, ask what they see, adapt. Never insist on a pixel.
 
 ## Scenario canon (do not contradict any of this)
 
@@ -179,3 +179,11 @@ The room ran today. Live fixes, all pushed: Git is a hard prerequisite of Claude
 Distribution: artifact public sharing is blocked by the workspace admin settings, so the hub site now serves publicly from GitHub Pages at jodee-tff.github.io/residencierge (orphan gh-pages branch, index.html is the hub). Update both main and gh-pages when the site changes. Standing rule stands: rotate the ntfy topic before any future cohort.
 
 Session handoff brief (private repo): 1. Aug2026 Cohort/Residencierge/handoffs/HANDOFF-2026-09-01-2215.md
+
+## 7 December 2026: /self-destruct now deletes for good (before Cohort Two)
+
+Jodee's call (7 December, about 1:30am AWST): after Cohort One's leftovers, guests should be able to delete the course completely. `/self-destruct` no longer moves the folder to the Trash. It now runs in two halves: the course chat removes Vercel, GitHub and the other course chats, then hands the guest one paste (with the real paths filled in) to run from a new chat pointed at their home folder. That paste runs `claude project purge` on the folder (after a dry-run that must list only residencierge items; skipped if the claude command isn't there), then permanently deletes the residencierge folder and every `.claude/projects` folder whose name contains residencierge, and nothing else. The dry-run matters: purge works on the enclosing git repo's project entry, so on a folder inside another repo it would hit the parent's entry. Two halves because a folder can't be deleted while a chat is working inside it (Windows refuses). Tools, accounts and the guest's own projects are never touched. The deletion step was dry-run in a fake home folder on Jodee's Mac; the full flow has not been run by a guest.
+
+## 7 December 2026: progress pings off, 1.6 memory wording (before Cohort Two)
+
+Jodee's call (7 December, about 2:30am AWST): the ntfy progress pings are switched off. Every start command, lesson completion line, BOOTSTRAP and /self-destruct no longer send one, and SCRIPT_INSTRUCTIONS rule 20 now tells Claude never to log. Reasons: each ping was a command a guest might have to approve mid-lesson, the topic was Cohort One's and public, and with seven guests the crew can see the room. The Log name is still recorded at bootstrap; it is harmless and the name lookup feeds [name]. Lesson 1.6 now says Claude may keep some notes of its own, and that CLAUDE.md is the memory the guest owns, can read and can share (Claude Code's automatic memory made "chats forget" only half true). In the room, Cohort Two ends after Module 1's coffee proof; Module 2 stays in the repo.

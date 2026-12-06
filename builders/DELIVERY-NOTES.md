@@ -28,7 +28,7 @@ For Jodee only. The concierge never mentions this file.
 1. Fresh machine or fresh folder, home folder, NOT Documents. Paste the clone prompt. Say nothing else.
 2. Watch for: the folder move after 1.1 (the riskiest step), finding the Files panel, the WOMBAT verification, the naming beat, whether the hunch feels natural to type.
 3. Rule: do not rescue for 60 seconds. Where they stall is the fix list.
-4. Watch the ntfy feed as they go; every lesson should show a start and a complete.
+4. Progress pings are switched off (December 2026), so watch the screen instead.
 
 ## Reminders
 
