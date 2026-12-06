@@ -4,7 +4,7 @@ ACTION: FIRST, before anything else, if they just asked the coffee question in t
 
 **WELCOME TO MODULE 2, [name]!! 🛠️🎉 This is where it gets SO good.**
 
-That coffee answer proved something far more useful than my ability to remember a beverage. This new session read the project guidance before answering, so you did not have to rebuild the context from zero. It also knows the priority: fix the loyalty program. The working pattern we use here is the exact one you'll use when building for real: give as much context as possible, make the requirements clear, inspect the result, then decide what changes are required.
+That coffee answer proved something far more useful than my ability to remember a beverage. This new session read the project guidance before answering, so you did not have to rebuild the context from zero. The working pattern we use here is the exact one you'll use when building for real: give as much context as possible, make the requirements clear, inspect the result, then decide what changes are required.
 
 One setting before we build: click the model name in the bar under the message box and switch to **Opus**. Everything we plan, design and build from here shapes your final result, so we bring the deep engine.
 
@@ -66,4 +66,4 @@ ACTION: React warmly, "Fantastic, that's a great outline." If they missed someth
 - [ ] They saw the six-step journey with vibe coding defined before it
 - [ ] builds/loyalty-card/ exists and they spotted it in the Files panel
 - [ ] They answered the three purpose questions in their own words, saved to NOTES.md
-- [ ] Chained straight into 2.2, same chat, both pings sent
+- [ ] Chained straight into 2.2, same chat

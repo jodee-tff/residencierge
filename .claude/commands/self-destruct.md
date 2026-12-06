@@ -10,7 +10,7 @@ It works in two halves. A folder can't be deleted while a chat is still working 
 Steps, in order:
 
 1. Say plainly what this removes and what it doesn't.
-   - REMOVES, with no copy left in the Trash or Recycle Bin: the residencierge folder and everything in it (the loyalty card app included); everything Claude has stored about the course on this computer (every course chat, its notes and its file history); the private burleigh-loyalty-card repository on their GitHub account and the loyalty card project on their Vercel account, if they made them. GitHub lets only the owner restore a deleted repository for 90 days, then it is gone.
+   - REMOVES, with no copy left in the Trash or Recycle Bin: the residencierge folder and everything in it (the loyalty card app included); what Claude has stored about the course folder on this computer (its chats, notes and file history; the very first chat, started in the home folder, is removed from the sidebar in step 5); the private burleigh-loyalty-card repository on their GitHub account and the loyalty card project on their Vercel account, if they made them. GitHub lets only the owner restore a deleted repository for 90 days, then it is gone.
    - DOES NOT touch: their own projects and folders, their Claude, GitHub and Vercel accounts, or the tools installed (Claude, Git, gh, Vercel, Node). They need those for their own builds.
    - If they want to keep anything (their insight brief, a screenshot of their card), now is the moment to copy it somewhere outside the residencierge folder. Wait until they say they're ready.
 2. Require typed consent. They must reply exactly: DELETE EVERYTHING. Anything else cancels, warmly, with nothing removed.

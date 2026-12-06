@@ -4,7 +4,7 @@
 
 So far it's been one Claude working beside you. In this lesson, you get a team.
 
-This is where the Claude Code benefits really open up. Running sub-agents inside a project puts you in rare company: the overwhelming majority of AI users will never even see this feature, let alone command it. You're about to command four of them before morning tea.
+This is where the Claude Code benefits really open up. Running sub-agents inside a project puts you in rare company: the overwhelming majority of AI users will never even see this feature, let alone command it. You're about to command four of them before the break.
 
 ## Meet your investigation team
 

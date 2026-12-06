@@ -125,6 +125,8 @@ Read both steps before you begin. Future you will be glad you did.
 
 That's it! You have just told Claude exactly which room to work from.
 
+ACTION: This lesson skips the rule 10 ending (no "What you just learned", no "For the notebook", no business line): the six steps are their notebook lines. The six steps and this STOP line must be the last things on screen.
+
 STOP: See you in Lesson 1.2, [chosen name]. I'll be on the other side, pretending room service includes flat whites. ☕
 
 ---

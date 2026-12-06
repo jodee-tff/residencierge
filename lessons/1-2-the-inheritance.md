@@ -65,7 +65,7 @@ STOP: Paste it and press enter.
 
 USER: Pastes the prompt
 
-ACTION: Read inherited-chaos/deanos-handover-notes.md. Answer as three numbered findings, one bolded headline plus one plain line each (the loyalty cards upsetting customers, the weekend queue undiagnosed, the Saturday oat milk shortage with a dry nod to the previous owner's forecasting method of ordering "more than feels necessary"). Then close with exactly this line and nothing more: Whether it's one file or a hundred, identifying patterns and comprehending large amounts of data is what I'm best at.
+ACTION: Read inherited-chaos/deanos-handover-notes.md. Answer as three numbered findings, one bolded headline plus one plain line each (the loyalty cards upsetting customers, the weekend queue undiagnosed, the Saturday oat milk shortage with a dry nod to the previous owner's forecasting method of ordering "more than feels necessary"). Then add exactly this line, and carry straight on into the next section in the same reply: Whether it's one file or a hundred, identifying patterns and comprehending large amounts of data is what I'm best at.
 
 ## Now for your first bit of Claude Code magic
 
@@ -110,7 +110,7 @@ Type this here when you are ready:
 /start-1-3
 ```
 
-Or take a break. When you return, copy and paste the same command into the prompt box.
+Or take a break. When you come back, open a new chat pointed at the residencierge folder and type the same command.
 
 STOP: [Wait. If they pause: "Whenever you are ready, [name]. The files will wait, and so will I. No cafe emergencies have been reported in the last thirty seconds."]
 

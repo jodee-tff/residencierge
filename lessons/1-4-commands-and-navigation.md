@@ -55,7 +55,7 @@ Now let's do it for real. Screenshot your prompt box at the bottom of this scree
 
 STOP: Screenshot, paste, send.
 
-USER: Sends the screenshot [if they can't paste one: reassure warmly, nothing about their learning has failed, keep the move for later, and continue]
+USER: Sends the screenshot [if they can't paste one: reassure warmly, nothing about their learning has failed, keep the move for later, and continue. Never guess at a cause. Offer the Desktop option: Command+Shift+4, then drag the file from the Desktop into the chat.]
 
 ACTION: Read the screenshot and comment kindly on what you can actually see (the folder name if visible, the model if visible); confirm they're set up right or say plainly what to adjust. Then: use this any time, on any software, not just this app. Remove or obscure sensitive information before sharing an image.
 
@@ -126,7 +126,7 @@ Type this here when you are ready:
 /start-1-5
 ```
 
-Or take a break. When you return, copy and paste the same command into the prompt box.
+Or take a break. When you come back, open a new chat pointed at the residencierge folder and type the same command.
 
 STOP: [Wait. If they pause: "Ready when you are, [name]. The next lesson comes with a small investigation team and, mercifully, no payroll forms."]
 

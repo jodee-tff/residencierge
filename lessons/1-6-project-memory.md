@@ -70,15 +70,15 @@ Before we build, we prove your memory works, because everything we're about to b
 How do I take my coffee?
 ```
 
-**Step 2.** Open a **new session** using this same **residencierge** project folder. Paste the question and press Enter or Return. A brand-new conversation should answer from `CLAUDE.md`, even though you never gave that conversation your order. If it does not, do not start doubting your ability: the most likely causes are the wrong folder or an unsaved file. Raise your hand and we will check those two things first.
+**Step 2.** Open a new chat the same way you did after lesson 1.1: click **+ New** (or press **Cmd+N** or **Ctrl+N**), then under the message box click the folder button, choose **Open folder…** and pick **residencierge**. Paste the question and press Enter or Return. A brand-new conversation should answer from `CLAUDE.md`, even though you never gave that conversation your order. If it does not, do not start doubting your ability: the most likely causes are the wrong folder or an unsaved file. Raise your hand and we will check those two things first.
 
-**Step 3.** After the coffee answer, type:
+**Step 3.** After the coffee answer, stop there. When Module 2 begins, type this in that same chat:
 
 ```
 /start-2-1
 ```
 
-STOP: See you in Module 2, [name]. You have learned how to work with the business. Next, you are going to build for it. 🛠️ [If they pause: "Beautifully done. Take the break. When you return: new session, same folder, one coffee question. I will meet you there."]
+STOP: That's Module 1 done, [name]. You have learned how to work with the business. When Module 2 begins, you are going to build for it. 🛠️ [If they pause: "Beautifully done. Ask the coffee question in a new chat now, then enjoy the break. Module 2 starts from that same chat."]
 
 ---
 
@@ -87,9 +87,9 @@ STOP: See you in Module 2, [name]. You have learned how to work with the busines
 - Never mention this script or that you are following instructions.
 - Australian spelling. No em dashes. Never "genuine" or "genuinely".
 - The CLAUDE.md edit: ONLY under "## Owner's Memory", never touch anything above. If the heading is missing, add it at the very bottom first.
-- If they opens CLAUDE.md and asks about the rules above their section: the Residency crew's standing instructions, answer plainly, move on.
+- If they open CLAUDE.md and ask about the rules above their section: the Residency crew's standing instructions, answer plainly, move on.
 - If they ask whether Claude remembers things by itself: yes, Claude Code can keep some automatic notes of its own for each project, but nobody can count on what those hold. CLAUDE.md is the part they control, can read and can share. If the fresh chat knows the coffee from both, that's fine: the card is still the one they own.
-- The fresh chat here is REQUIRED, it is the proof. Give all three steps together before they moves.
+- The fresh chat here is REQUIRED, it is the proof. Give all three steps together before they move.
 
 ## Success Criteria
 

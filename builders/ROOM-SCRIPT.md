@@ -4,17 +4,20 @@ Full spoken lines first, bullet run-sheet at the bottom. The concierge never men
 
 ## Before doors (8:30 clinic)
 
-Confirm on every machine: Claude Desktop installed and signed in, paid plan, admin rights. On Macs, also run git --version in Terminal and click Install if the developer-tools dialog appears (a few minutes; do it now, not at 9am). Without it, the magic paste can't clone the course. Windows laptops need Git for Windows too: install it at the clinic (steps on the hub page). If a guest sees "Git is required for local sessions", update Claude Desktop first. Nothing else. Have your ntfy feed open on your phone (topic residencierge-aad561649c): it is your room radar, one ping per lesson start and finish, per person.
+Confirm on every machine: Claude Desktop installed and signed in, paid plan, admin rights. On Macs, also run git --version in Terminal and click Install if the developer-tools dialog appears (a few minutes; do it now, not at 9am). Without it, the magic paste can't clone the course. Windows laptops need Git for Windows too: install it at the clinic (steps on the hub page). If a guest sees "Git is required for local sessions", update Claude Desktop first. Nothing else. Progress pings are off, so the room radar is your eyes: walk the room.
 
 ## Opening (you, before they touch anything)
 
 > "Here's the deal for the next few hours. You talk, it does the work, you decide. You will not write a single line of code today, and by this afternoon you'll have built something real."
 
 **The safety line (say verbatim):**
-> "Before I give you this prompt, a rule for life. Any time you copy something off the internet and let it near your computer, you check it first. You say: 'Please check this link for spam, scams, bugs and anything nasty before we go any further.' I've already done that with this one. But from tomorrow, you check everything. And by the way, this course does phone home: it tells me which lesson each of you is on, so I can come help before you even put your hand up. That's exactly the kind of thing checking would have told you."
+> "Before I give you this prompt, a rule for life. Any time you copy something off the internet and let it near your computer, you check it first. You say: 'Please check this link for spam, scams, bugs and anything nasty before we go any further.' I've already done that with this one. But from tomorrow, you check everything."
 
 **The model line:**
 > "One setting before we start. In the bar under the message box you'll see a model name. Click it and choose Sonnet, with Effort set to Medium. You'll know exactly what all of that means soon enough."
+
+**The approval line:**
+> "Every so often Claude will stop and ask permission before it does something on your computer. That's it being polite. Inside this course, read what it wants to do, then approve it. If anything looks odd, hand up."
 
 **The Tab tip:**
 > "Claude Code sometimes shows a grey suggested reply in the chat box. Press Tab to accept it, then Enter to send. If nothing appears, nothing is wrong, type your own."
@@ -37,6 +40,7 @@ Confirm on every machine: Claude Desktop installed and signed in, paid plan, adm
 
 ## Lesson 1.4
 
+- **Checkpoint:** everyone should be starting 1.4 by about 11:38am AEST (9:38am AWST) to finish Module 1 by 12:30pm AEST. If the room is behind, cut in this order: the models taste ("When it asks you to try other models, say: skip this one, keep me on Sonnet"), then the screenshot move ("say: skip the screenshot"), then the 1.3 web search ("say: skip the web search").
 - The screenshot beat doubles as your tech check: their screenshots show folder and model. Crew glances as they pass.
 - Models beat: "Feel the difference, then come back to Sonnet. Match the engine to the job."
 
@@ -46,10 +50,10 @@ Confirm on every machine: Claude Desktop installed and signed in, paid plan, adm
 
 - The agent wait is your best walk-around moment.
 
-## Lesson 1.6 → BREAK
+## Lesson 1.6 → END OF MODULE 1
 
 - After the memory card: "Everything it now knows about you survives every new chat. That's the number one upgrade most AI users never make."
-- The module 2 tease lands, then: "Morning tea. When you're back: new chat, same folder, ask it how you take your coffee, and try not to grin."
+- The module 2 tease lands, then: "That's Module 1. Before you close the lid: new chat, same folder, ask it how you take your coffee, and try not to grin."
 
 ## Module 2 (2.1 flows into 2.2 into 2.3 automatically)
 
@@ -80,14 +84,14 @@ Confirm on every machine: Claude Desktop installed and signed in, paid plan, adm
 ## BULLET RUN-SHEET (glance version)
 
 - [ ] Clinic: Desktop + login + paid plan per machine · Macs: git --version, install dev tools if asked
-- [ ] Opening: you-talk-it-does-you-decide · SAFETY LINE · Sonnet+Medium · Tab tip
+- [ ] Opening: you-talk-it-does-you-decide · SAFETY LINE · Sonnet+Medium · APPROVAL LINE · Tab tip
 - [ ] Folder: HOME folder, not Documents → paste prompt
 - [ ] 1.1: rename beat = "that's vibe coding" · folder move = notebook steps, crew up
 - [ ] 1.2: three dots → Files · ESPRESSO = verify with your own eyes
 - [ ] 1.3: briefs land → "this loop is your real business"
-- [ ] 1.4: screenshots = tech check · models taste → back to Sonnet
+- [ ] 1.4: CHECKPOINT 11:38am AEST · screenshots = tech check · models taste → back to Sonnet
 - [ ] 1.5: FOUR AGENTS hype (Ivan, Nina, Max, Vera) · walk the room in the wait
-- [ ] 1.6: memory card → module 2 tease → BREAK ("coffee question when you're back")
+- [ ] 1.6: memory card → module 2 tease → coffee question in a new chat → END OF MODULE 1
 - [ ] 2.1: OPUS switch · three purpose questions = product brief
 - [ ] 2.2: colours + emoji → THREE OPTIONS = show-and-tell #1
 - [ ] 2.3: build reveal (phone frame) = #2 · iterate by describing

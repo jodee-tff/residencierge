@@ -37,7 +37,7 @@ Format inspired by Carl Vellotti's "CC for Everyone" (ccforeveryone.com, repo: g
 - `.claude/commands/start-1-1.md` etc: the slash commands (template: silently read SCRIPT_INSTRUCTIONS, read the lesson script, begin immediately).
 - Scenario data: `company-context/` (about file, menu and prices), `inherited-chaos/` (Deano's handover notes, customer-feedback/reviews-dump.md, loyalty-card-numbers.md), `attachments/loyalty-flyer.png`, `templates/insight-brief-template.md`.
 - `organised/` and `outputs/`: the ONLY folders the tutor may write into.
-- `HANDOVER.md`: test protocol and extension prompt.
+- `builders/HANDOVER.md`: test protocol and extension prompt (moved out of the course root on 7 December 2026).
 - `README.md`: human-facing overview and the clone paste prompt (contains a YOUR-USERNAME placeholder until the GitHub repo URL is settled).
 
 **The companion website** (reference pages in the style of Carl's site, Home + Module 0 + Module 1, full locked course map, jkweb dark and gold design, desk bell 🛎️ brand mark):

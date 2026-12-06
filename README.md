@@ -31,11 +31,11 @@ The guest has just bought **Burleigh Heads Coffee Co.** from Deano, who ran it f
 ## Lesson map
 
 - **1-1 Welcome.** The three rules (you talk I do, the misnomer, raise your hand for Jodee or Erik), the scenario, housekeeping.
-- **1-2 The Inheritance.** Folder tour, what an .md file is, seeing files for real (Finder or File Explorer beside the Claude window), the hidden-word verification, Claude reads and summarises, first file created by conversation.
+- **1-2 The Inheritance.** Folder tour, what an .md file is, seeing files for real (the Files panel inside the Claude window), the hidden-word verification, Claude reads and summarises, first file created by conversation.
 - **1-3 Working the Files.** The @ mention, patterns from messy reviews, cross-file contradiction (500 cards, 9 redemptions), the flyer image reveal (stamps expire in 14 days), quick live web research, and a board-ready insight brief built from the template.
 - **1-4 Commands and Navigation.** Slash commands as saved instructions, the screenshot-and-ask move, and plan-before-do, practised by organising the inherited files.
 - **1-5 Agents.** Three parallel investigators answer the three never-answered questions at once; the owner picks the first move.
-- **1-6 Project Memory.** CLAUDE.md as the business brain: the owner's details go on the card, verified with his own eyes, then proven in a fresh chat. Closes Module 1.
+- **1-6 Project Memory.** CLAUDE.md as the business brain: the owner's details go on the card, verified with their own eyes, then proven in a fresh chat. Closes Module 1.
 - **2-1 Setup.** The memory proof, the module map, the build workspace and a personality pick, flowing straight into 2-2 in the same chat.
 - **2-2 Plan.** Needs, wants and declared assumptions become BUILD-PLAN.md; the look is chosen from three ready-made design directions.
 - **2-3 Build and Iterate.** The card is built from the plan on the tested design base, test-driven, then iterated with the how-to-ask-for-changes list.

@@ -138,7 +138,7 @@ Type this here when you are ready:
 /start-1-4
 ```
 
-Or take a break. When you return, copy and paste the same command into the prompt box.
+Or take a break. When you come back, open a new chat pointed at the residencierge folder and type the same command.
 
 STOP: [Wait. If they pause: "Ready when you are, [name]. You solved the loyalty mystery properly. Evidence first, owner second, technology third. Keep that order and you will make much better decisions than people who begin with a shiny tool."]
 
@@ -155,7 +155,7 @@ STOP: [Wait. If they pause: "Ready when you are, [name]. You solved the loyalty 
 
 ## Success Criteria
 
-- [ ] They used @ himself and got ranked patterns in two tight lists
+- [ ] They used @ themselves and got ranked patterns in two tight lists
 - [ ] They searched across folders without naming a file
 - [ ] The flyer image was read and the 14 day rule surfaced with the maths
 - [ ] Web research came back in five lines with a named Sources list
