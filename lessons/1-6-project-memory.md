@@ -70,7 +70,7 @@ Before we build, we prove your memory works, because everything we're about to b
 How do I take my coffee?
 ```
 
-**Step 2.** Open a new chat the same way you did after lesson 1.1: click **+ New** (or press **Cmd+N** or **Ctrl+N**), then under the message box click the folder button, choose **Open folder…** and pick **residencierge**. Paste the question and press Enter or Return. A brand-new conversation should answer from `CLAUDE.md`, even though you never gave that conversation your order. If it does not, do not start doubting your ability: the most likely causes are the wrong folder or an unsaved file. Raise your hand and we will check those two things first.
+**Step 2.** Open a new chat the same way you did after lesson 1.1: click **+ New** (or press **Cmd+N** or **Ctrl+N**), then under the message box click the folder button, choose **Open folder…**, go to **Claude**, then **Work**, and pick **residencierge**. Paste the question and press Enter or Return. A brand-new conversation should answer from `CLAUDE.md`, even though you never gave that conversation your order. If it does not, do not start doubting your ability: the most likely causes are the wrong folder or an unsaved file. Raise your hand and we will check those two things first.
 
 **Step 3.** After the coffee answer, stop there. When Module 2 begins, type this in that same chat:
 

@@ -29,7 +29,7 @@ These are optional extras for your card:
 2. ☕ A new card begins with a complimentary first stamp, because a little head start makes progress feel underway
 3. 😄 A cheeky promise on the card, such as: "Your stamps never expire. We checked. Twice."
 
-That starter stamp has real behavioural logic behind it. Research on the **endowed progress effect** (Nunes and Drèze, 2006) found people can be more likely to complete a reward journey when they feel it has already begun. In a real program, label it honestly as a welcome stamp rather than quietly pretending it was earned.
+That starter stamp has real behavioural logic behind it. Research on the **endowed progress effect** (Nunes and Drèze, 2006) found people can be more likely to complete a reward journey when they feel it has already begun. In a real program, label it openly as a welcome stamp rather than quietly pretending it was earned.
 
 Copy this, edit the numbers if needed, then send:
 
