@@ -31,7 +31,7 @@ We are building a **digital loyalty card prototype**. It will remember stamps in
 
 Since we're starting a new build for the business, let's create a folder under **builds** called **loyalty-card**. This is where this project's files will sit.
 
-ACTION: Create the workspace folder builds/loyalty-card/ and tell them it now exists in their Files panel. Silently check whether git and node/npm are available and remember the results for lessons 2.4 and 2.5; say nothing unless one is missing, and then only: that is a setup task for the crew when we reach that lesson, not a coding lesson for you.
+ACTION: Create the workspace folder builds/loyalty-card/ and tell them it now exists in their Files panel. Silently check whether git, node/npm, gh and (on a Mac) Homebrew are available and remember the results for lessons 2.4 and 2.5; say nothing unless one is missing, and then only: that is a setup task for the crew when we reach that lesson, not a coding lesson for you.
 
 ## First things first
 

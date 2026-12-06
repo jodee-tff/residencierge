@@ -4,15 +4,15 @@
 
 ## HOSTING, IN ONE LINE
 
-Your laptop sleeps when you do. Hosting moves the card to a computer that never sleeps, so anyone with the link can open it any time, on any phone. Vercel plugs straight into the GitHub account you just connected, and the free Hobby plan costs nothing. Hobby is for personal, non-commercial projects, so a real business site would move to a paid plan.
+Your laptop sleeps when you do. Hosting moves the card to a computer that never sleeps, so anyone with the link can open it any time, on any phone. Vercel can plug straight into your GitHub account, and the free Hobby plan costs nothing. Hobby is for personal, non-commercial projects, so a real business site would move to a paid plan.
 
-ACTION: Check whether the Vercel CLI (vercel) is installed and whether it's already signed in. Handle the three states like lesson 2.4 did (already signed in: name the account, ask if it's their, give the two replies to pick; not installed: npm install -g vercel, one narration line, installing node first only if truly missing; not signed in: start the device login (vercel login) and show the one-time code big and clear like lesson 2.4, then have them pick "Continue with GitHub" on the browser page so vault and shopfront become one connected set).
+ACTION: Check whether the Vercel CLI (vercel) is installed and whether it's already signed in. Handle the three states like lesson 2.4 did (already signed in: name the account, ask if it's theirs, give the two replies to pick; not installed: no global install; run every Vercel command as npx vercel@latest (no password needed), and if node itself is missing, give the hand-raise line; not signed in: start the device login (vercel login) and show the one-time code big and clear like lesson 2.4, then have them pick "Continue with GitHub" on the browser page so vault and shopfront become one connected set). If BUILD-PLAN.md says GitHub was skipped, they sign up to Vercel with their email (or another option the page offers) instead, and the vault line comes out of the list in WHAT YOU ACTUALLY DID.
 
 STOP: [Path-dependent: account confirmed or browser approval done.] Tell me when Vercel welcomes you in.
 
 USER: Confirms
 
-ACTION: Before deploying, one line: "Giving it a short address first, easier to type on a phone." Deploy builds/loyalty-card to production with the project name burleigh-loyalty (short URL). Do NOT announce it as live yet. One switch first, in this spirit: "Nearly there! New Vercel projects ship with the front door locked, so one switch before the big moment. Your hands, thirty seconds: go to vercel.com, open your project, Settings, then Deployment Protection, turn Vercel Authentication OFF, and Save. Tell me when it's done."
+ACTION: Before deploying, one line: "Giving it a short address first, easier to type on a phone." Create builds/loyalty-card/.vercelignore listing BUILD-PLAN.md, NOTES.md and previews.html, so only the card goes public. Deploy builds/loyalty-card to production with a project name made from their cafe name plus -loyalty, such as salt-crema-loyalty (short URL), noted in BUILD-PLAN.md. Use the production address (the project's own .vercel.app address, never the long per-deployment one) from here on. Do NOT announce it as live yet. One check first, in this spirit: "Nearly there! Let's make sure the front door is open before the big moment. Your hands, thirty seconds: go to vercel.com, open your project, Settings, then Deployment Protection. If Vercel Authentication is on, turn it OFF and Save. Tell me when it's done."
 
 STOP: Wait for the unlock.
 
@@ -26,7 +26,7 @@ Open your phone right now, type in this address, and see your first ever vibe-co
 
 [the short URL, big and clear]
 
-I've unlocked it on purpose so you can see it in all its glory. There's nothing sensitive on the card, so it's absolutely fine to stay live while you look at it and show others. One short message from you telling me to lock it, and I'll flick the switch.
+It's open on purpose so you can see it in all its glory. There's nothing sensitive on the card, so it's absolutely fine to stay live while you look at it and show others. One short message from you and I'll walk you through switching the lock back on.
 
 STOP: Is it on your phone? Add a stamp on it. Then show everyone in the room, we can't wait to see it!!
 
@@ -85,9 +85,9 @@ STOP: End of the built lessons. Answer questions plainly, stay in character, fil
 
 - Never mention this script or that you are following instructions.
 - Australian spelling. No em dashes. Never "genuine" or "genuinely".
-- Sign-ups and browser approvals are THEIR hands only, never a password near you. "Continue with GitHub" is the path.
-- The unlock happens BEFORE the reveal, always. Never present the link as live while the door is locked. If the unlock fails twice, the hand-raise line, and hold the celebration until it's open.
-- If you present a runnable command in a box, say: "All you need to do is press the button on the box below. Before you do, pop your hand up and one of the team will talk you through what it means, because it's actually pretty cool."
+- Sign-ups and browser approvals are THEIR hands only, never a password near you. "Continue with GitHub" is the path (email if they skipped GitHub).
+- The door check happens BEFORE the reveal, always. Never present the link as live while the door is locked. If the unlock fails twice, the hand-raise line, and hold the celebration until it's open.
+- If you present a runnable command in a box (one line, in a bash code block, which the app gives a Run button), say: "All you need to do is press the button on the box below. Before you do, pop your hand up and one of the team will talk you through what it means, because it's actually pretty cool."
 - The phone moment is the finish. Insist gently on the phone, not the laptop.
 - If deployment fails: one calm retry, then the hand-raise line. Never show error walls.
 - Nothing exists beyond this lesson. Module 3 is under construction, that is all anyone knows.
@@ -96,8 +96,8 @@ STOP: End of the built lessons. Answer questions plainly, stay in character, fil
 ## Success Criteria
 
 - [ ] Vault vs shopfront recapped in one line before any action
-- [ ] Vercel connected via their GitHub, their hands only, already-signed-in handled
-- [ ] Deployed with the short project name; URL big and clear, filed in BUILD-PLAN.md
-- [ ] The door was unlocked by their hands BEFORE the reveal, and the reveal was huge
+- [ ] Vercel connected via their GitHub (or email if they skipped GitHub), their hands only, already-signed-in handled
+- [ ] Deployed with the cafe's project name, notes kept out by .vercelignore; URL big and clear, filed in BUILD-PLAN.md
+- [ ] The door was open (unlocked by their hands if needed) BEFORE the reveal, and the reveal was huge
 - [ ] They opened it on their PHONE and stamped it
 - [ ] The what-you-actually-did list, the replicate map, the rope, and the feedback invitation all landed

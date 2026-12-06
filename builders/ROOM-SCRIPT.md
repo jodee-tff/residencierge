@@ -4,7 +4,7 @@ Full spoken lines first, bullet run-sheet at the bottom. The concierge never men
 
 ## Before doors (8:30 clinic)
 
-Confirm on every machine: Claude Desktop installed and signed in, paid plan, admin rights. On Macs, also run git --version in Terminal and click Install if the developer-tools dialog appears (a few minutes; do it now, not at 9am). Without it, the magic paste can't clone the course. Windows laptops need Git for Windows too: install it at the clinic (steps on the hub page). If a guest sees "Git is required for local sessions", update Claude Desktop first. Nothing else. Progress pings are off, so the room radar is your eyes: walk the room.
+Confirm on every machine: Claude Desktop installed and signed in, paid plan, admin rights. On Macs, also run git --version in Terminal and click Install if the developer-tools dialog appears (a few minutes; do it now, not at 9am). Without it, the magic paste can't clone the course. Windows laptops need Git for Windows too: install it at the clinic (steps on the hub page). Before Module 2, install the GitHub CLI on every laptop from cli.github.com. It needs the guest's admin password, so do it at the clinic. If a guest sees "Git is required for local sessions", update Claude Desktop first. Nothing else. Progress pings are off, so the room radar is your eyes: walk the room.
 
 ## Opening (you, before they touch anything)
 
@@ -66,7 +66,7 @@ Confirm on every machine: Claude Desktop installed and signed in, paid plan, adm
 ## Lessons 2.4 and 2.5 (crew-intensive)
 
 - Call it before 2.4: "This next lesson connects a GitHub account. If you don't have one, hands up as you get there, we'll make one together, two minutes. Your passwords never go anywhere near the chat, and it'll show you why."
-- 2.5: "Vercel, one click, Continue with GitHub." The concierge has them unlock the link BEFORE the reveal. Then: phones out. "Type the address into your phone. Now show the room. We can't wait to see them."
+- 2.5: "Vercel, one click, Continue with GitHub." The concierge has them check the link is open (and unlock it if needed) BEFORE the reveal. Then: phones out. "Type the address into your phone. Now show the room. We can't wait to see them."
 
 ## Close
 

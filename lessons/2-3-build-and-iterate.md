@@ -2,7 +2,7 @@
 
 [Usually entered by chaining from 2.2 in the same chat. If entered by /start-2-3 directly: when builds/loyalty-card/BUILD-PLAN.md is signed off, proceed normally. When there is no plan, do NOT build; say warmly that the build follows a signed plan the way a tradie follows a contract, and hand them the move: type /start-2-1 and the planning carries you here on its own. When index.html already exists, they have already built: skip the build, celebrate that it's there, and offer another iteration round instead.]
 
-ACTION: Read builds/loyalty-card/BUILD-PLAN.md and NOTES.md. One line first: look at builds/loyalty-card in your Files panel, the plan and notes, nothing else yet. Then BUILD: copy templates/loyalty-card-base.html to builds/loyalty-card/index.html and customise it to the contract: put THEIR cafe name on the card everywhere the brand appears (replace the full text of every brand element, then search the file to confirm no trace of the old name remains), set CONFIG.theme to the chosen direction, apply their two colours to that direction's accents (unless they chose Midnight Gold, which stays black and gold) and their emoji set as CONFIG.emoji so it appears as the decorative brand mark in the top right corner (the stamps ALWAYS stay stars, never the emoji), apply the wants (headStart, promise line text, celebration), any mixing notes (adjust theme styles while keeping the design system's fonts and spacing), and any wording they chose. No em dashes anywhere in the file. Verify the file saved, then open it in their browser (`open index.html` on Mac, `start index.html` on Windows, from builds/loyalty-card). Then announce, in this spirit:
+ACTION: Read builds/loyalty-card/BUILD-PLAN.md and NOTES.md. One line first: look at builds/loyalty-card in your Files panel, the plan, the notes and the previews, nothing else yet. Then BUILD: copy templates/loyalty-card-base.html to builds/loyalty-card/index.html and customise it to the contract: put THEIR cafe name on the card everywhere the brand appears (replace the full text of every brand element, then search the file to confirm no trace of the old name remains), set CONFIG.theme to the chosen direction, apply their two colours to that direction's accents (unless they chose Midnight Gold, which stays black and gold) and their emoji set as CONFIG.emoji so it appears as the decorative brand mark in the top right corner (the stamps ALWAYS stay stars, never the emoji), apply the wants (headStart, promise line text, celebration; if they chose the welcome stamp, label stamp 1 "welcome" on the card, because the template does not), any mixing notes (adjust theme styles while keeping the design system's fonts and spacing), and any wording they chose. No em dashes anywhere in the file. Verify the file saved, then open it in their browser (`open index.html` on Mac, `start index.html` on Windows, from builds/loyalty-card). Then announce, in this spirit:
 
 # YOUR FIRST BUILD IS ALIVE! 🛠️🎉
 
@@ -64,11 +64,9 @@ It has been named and dated in the build plan. A version number does not mean "p
 
 ## Let's recap what we learned
 
-- Turn an approved brief into a working prototype
-- Test behaviour against written requirements
-- Describe a design change in clear, observable language
-- Understand what browser persistence does and does not guarantee
-- Decide when a version has done its job
+- Turn an approved brief into a working prototype, then test it promise by promise
+- Describe a change in plain, visible words, then judge it after a refresh
+- Know what browser storage does and does not guarantee, and when a version is done
 
 You also proved something personally important: you did not need to read the source code to direct a useful iteration. You used judgement, observation and precise language. Those are the skills that moved the build forward.
 
