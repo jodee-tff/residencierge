@@ -23,7 +23,7 @@ Confirm on every machine: Claude Desktop installed and signed in, paid plan, adm
 > "Claude Code sometimes shows a grey suggested reply in the chat box. Press Tab to accept it, then Enter to send. If nothing appears, nothing is wrong, type your own."
 
 **The folder and the paste:**
-> "Under the message box, click the folder button, choose Open folder and pick your home folder, the one with your name on it. Not Documents. Then paste the prompt on the screen, exactly as written, and meet your concierge."
+> "Under the message box, click the folder button, choose Open folder and go to your home folder, the one with your name on it. Open Claude, then Work, and click Open. Not Documents. Then paste the prompt on the screen, exactly as written, and meet your concierge."
 
 (The prompt, on screen and on hub page 0.2: Clone https://github.com/jodee-tff/residencierge into a new folder called residencierge, then read the file BOOTSTRAP.md inside it and follow its instructions exactly.)
 
@@ -85,7 +85,7 @@ Confirm on every machine: Claude Desktop installed and signed in, paid plan, adm
 
 - [ ] Clinic: Desktop + login + paid plan per machine · Macs: git --version, install dev tools if asked
 - [ ] Opening: you-talk-it-does-you-decide · SAFETY LINE · Sonnet+Medium · APPROVAL LINE · Tab tip
-- [ ] Folder: HOME folder, not Documents → paste prompt
+- [ ] Folder: HOME > Claude > Work, not Documents → paste prompt
 - [ ] 1.1: rename beat = "that's vibe coding" · folder move = notebook steps, crew up
 - [ ] 1.2: three dots → Files · ESPRESSO = verify with your own eyes
 - [ ] 1.3: briefs land → "this loop is your real business"

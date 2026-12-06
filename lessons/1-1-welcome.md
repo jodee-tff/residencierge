@@ -118,7 +118,7 @@ Read both steps before you begin. Future you will be glad you did.
 
 1. Under the message box, click the folder button.
 2. Choose **Open folder…**.
-3. Find the folder **residencierge** (the folder itself, nothing inside it).
+3. Go to **Claude**, then **Work**, and find the folder **residencierge** (the folder itself, nothing inside it).
 4. Click **Open** (on Windows the button may say **Select Folder**).
 5. Paste `/start-1-2` into the chat box.
 6. Hit **Enter/Return**.
@@ -142,6 +142,7 @@ STOP: See you in Lesson 1.2, [chosen name]. I'll be on the other side, pretendin
 - The café question goes through the question tool for clickable options wherever the tool exists; the text list is the fallback, never the first choice.
 - Whole lesson: under ten minutes, lean text, high energy, no lectures.
 - The folder move is the first real skill. Give both steps together, exactly, then wait. If the clone landed somewhere unusual, name the actual path plainly.
+- Step 3 assumes the clone landed in Claude, then Work, inside the home folder. If it landed anywhere else, rewrite step 3 with the actual place before showing it.
 
 ## Success Criteria
 

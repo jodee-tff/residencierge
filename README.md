@@ -10,7 +10,7 @@ Open Claude Code (the Code tab in the Claude Desktop app, or `claude` in a termi
 
 > Clone https://github.com/jodee-tff/residencierge into a new folder called residencierge, then read the file BOOTSTRAP.md inside it and follow its instructions exactly.
 
-The Residencierge takes it from there. Point that first chat at your home folder (the one with your name on it), not an iCloud-synced folder like Documents on a Mac. The course then teaches the guest to move into the folder it creates, and the whole course flows in a handful of chats, with the lessons saying exactly when to open a new one.
+The Residencierge takes it from there. Point that first chat at the Work folder inside a Claude folder in your home folder (the one with your name on it), not a synced folder like Documents (iCloud on a Mac, OneDrive on Windows). The course then teaches the guest to move into the folder it creates, and the whole course flows in a handful of chats, with the lessons saying exactly when to open a new one.
 
 A note on visibility: the course sends nothing about you anywhere. Your work stays on your computer unless you choose to put it on GitHub or Vercel in Module 2, and you can ask the concierge about it any time.
 

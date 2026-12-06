@@ -26,7 +26,7 @@ For Jodee only. The concierge never mentions this file.
 
 ## Novice test protocol (sister or daughter, evening before)
 
-1. Fresh machine or fresh folder, home folder, NOT Documents. Paste the clone prompt. Say nothing else.
+1. Fresh machine or fresh folder: home folder > Claude > Work, NOT Documents. Paste the clone prompt. Say nothing else.
 2. Watch for: the folder move after 1.1 (the riskiest step), finding the Files panel, the ESPRESSO verification, the naming beat, whether the hunch feels natural to type.
 3. Rule: do not rescue for 60 seconds. Where they stall is the fix list.
 4. Progress pings are switched off (December 2026), so watch the screen instead.
